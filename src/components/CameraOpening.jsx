@@ -134,7 +134,7 @@ export default function CameraOpening({ polaroidPhoto1, onStartExperience }) {
       </div>
 
       <div className="camera-footer">
-        <span>EST. 2027</span>
+        <span>EST. 2026</span>
         <span>A LOVE STORY IN MONOCHROME</span>
       </div>
     </main>
