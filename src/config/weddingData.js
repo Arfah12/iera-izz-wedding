@@ -72,7 +72,7 @@ contacts: [
     title: "Wakil Pihak Perempuan 1",
     titleEn: "Bride's Family Representative 1",
     name: "Zam",
-    phone: "+60136061005",
+    phone: "+601157204153",
   },
   {
     title: "Wakil Pihak Perempuan 2",
