@@ -53,7 +53,7 @@ PIHAK LELAKI
         </p>
 
         <p className="invitation-english">
-          With gratitude to the Almighty, we cordially invite you 
+          With gratitude to the Almighty, we cordially invite Sir/Mdm/Mr/Mrs 
         </p>
 
         {/* Marriage Ceremony */}
