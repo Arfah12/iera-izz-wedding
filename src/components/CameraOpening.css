@@ -280,7 +280,7 @@
 
 .snap-text {
   font-family: "Inter", sans-serif;
-  font-size: 10px;
+  font-size: 11.2px;
   font-weight: 600;
   letter-spacing: 2px;
   color: #294765;
@@ -468,7 +468,7 @@
 
 .camera-shutter-hint {
   position: absolute;
-  right: -20px;
+  right: -28px;
   bottom: 220px;
   display: flex;
   flex-direction: column;
@@ -481,9 +481,9 @@
 
 .snap-text {
   font-family: "Inter", sans-serif;
-  font-size: 7px;
-  font-weight: 600;
-  letter-spacing: 2px;
+  font-size: 11.2px;
+  font-weight: 780;
+  letter-spacing: 1px;
   color: #294765;
   white-space: nowrap;
 }
@@ -535,13 +535,14 @@
   }
 
   .camera-shutter-hint {
-    right: -45px;
+    right: -24px;
     bottom: 220px;
   }
 
-  .snap-text {
-    font-size: 14px;
-    letter-spacing: 0.5px;
+   .snap-text {
+    font-size: 11.2px;
+    letter-spacing: 1px;
+   font-weight: 780;
   }
 
   .snap-arrow {
@@ -585,13 +586,14 @@
     letter-spacing: 3px;
   }
   .camera-shutter-hint {
-    right: -35px;
+    right: -18px;
     bottom: 200px;
   }
 
   .snap-text {
-    font-size: 13px;
+    font-size: 10.2px;
     letter-spacing: 1px;
+   font-weight: 780;
   }
 
   .snap-arrow {
